@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Let's Makeup – Premium Beauty Salon Lahore</title>
+  <!-- SEO meta tags -->
+  <meta name="description" content="Let's Makeup – Professional bridal, party makeup & skincare in Bahria Town Lahore. Premium products & expert artists. Book your appointment today.">
+  <meta name="keywords" content="beauty salon Lahore, bridal makeup Lahore, party makeup, skincare, Bahria Town salon, Let's Makeup">
+  <meta name="author" content="Let's Makeup">
+  <meta name="geo.region" content="PK-PB">
+  <meta name="geo.placename" content="Lahore">
+  <meta name="geo.position" content="31.365;74.345">
+  <!-- Tailwind + font + lightbox CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" rel="stylesheet">
+  <style>
+    * { font-family: 'Montserrat', sans-serif; }
+    h1, h2, h3, .serif { font-family: 'Playfair Display', serif; }
+    body { background: #fefcf9; color: #2d2a2a; }
+    .gold { color: #b5976d; }
+    .bg-gold { background-color: #b5976d; }
+    .border-gold { border-color: #b5976d; }
+    .hover-gold:hover { color: #b5976d; }
+    .soft-rose { color: #f3e3da; }
+    .bg-soft-rose { background-color: #fbf4f0; }
+    .btn-gold { background: #b5976d; color: white; transition: all 0.3s; }
+    .btn-gold:hover { background: #9e7e58; transform: translateY(-2px); box-shadow: 0 10px 25px -5px rgba(181,151,109,0.4); }
+    .card-hover { transition: all 0.3s ease; }
+    .card-hover:hover { transform: translateY(-8px); box-shadow: 0 25px 40px -12px rgba(0,0,0,0.15); }
+    .nav-blur { backdrop-filter: blur(8px); background: rgba(255, 255, 255, 0.8); }
+    .whatsapp-float, .call-float { position: fixed; right: 20px; width: 55px; height: 55px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 28px; box-shadow: 0 8px 20px rgba(0,0,0,0.15); z-index: 40; transition: all 0.2s; }
+    .whatsapp-float { bottom: 100px; background: #25D366; }
+    .call-float { bottom: 30px; background: #b5976d; }
+    .whatsapp-float:hover, .call-float:hover { transform: scale(1.1); }
+    .stars i { color: #f8b84a; margin-right: 2px; }
+    .price-tag { color: #b5976d; font-weight: 600; }
+    .lightbox-img { cursor: pointer; transition: all 0.3s; }
+    .lightbox-img:hover { opacity: 0.8; transform: scale(1.02); }
+  </style>
+</head>
+<body class="antialiased">
+
+<!-- Sticky navigation bar (mobile-first) -->
+<nav class="sticky top-0 z-30 nav-blur border-b border-gold/20 px-4 py-3 md:py-4">
+  <div class="max-w-7xl mx-auto flex items-center justify-between">
+    <a href="#" class="serif text-2xl md:text-3xl font-bold gold tracking-wide">Let's Makeup</a>
+    <div class="flex gap-4 text-sm md:text-base font-medium">
+      <a href="#services" class="hover-gold transition">Services</a>
+      <a href="#gallery" class="hover-gold transition">Gallery</a>
+      <a href="#book" class="hover-gold transition">Book</a>
+      <a href="#contact" class="hover-gold transition">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Floating buttons -->
+<a href="https://wa.me/923208145464" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<a href="tel:+923208145464" class="call-float" aria-label="Call now"><i class="fas fa-phone-alt"></i></a>
+
+<!-- HERO SECTION -->
+<section class="relative h-screen max-h-[700px] min-h-[600px] flex items-center justify-center text-center bg-cover bg-center" style="background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.3)), url('https://images.pexels.com/photos/6629882/pexels-photo-6629882.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2');">
+  <div class="absolute inset-0 bg-black/10"></div>
+  <div class="relative z-10 text-white px-4 max-w-3xl mx-auto">
+    <h1 class="serif text-5xl md:text-6xl lg:text-7xl font-bold mb-4 drop-shadow-lg">Let's Makeup</h1>
+    <p class="text-xl md:text-2xl font-light mb-8 drop-shadow-md">Professional Beauty & Makeup Studio</p>
+    <p class="text-lg md:text-xl max-w-2xl mx-auto mb-10 drop-shadow-md">Enhancing your beauty with expert makeup and skincare services in Lahore.</p>
+    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="#book" class="btn-gold px-8 py-4 rounded-full text-lg font-semibold shadow-lg">📅 Book Appointment</a>
+      <a href="tel:+923208145464" class="bg-white text-gray-800 hover:bg-gray-100 px-8 py-4 rounded-full text-lg font-semibold shadow-lg transition flex items-center justify-center gap-2"><i class="fas fa-phone-alt gold"></i> Call Now</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="py-20 px-4 bg-soft-rose">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="serif text-4xl md:text-5xl font-bold text-center gold mb-6">About Let's Makeup</h2>
+    <div class="w-24 h-1 bg-gold mx-auto mb-12"></div>
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <p class="text-lg leading-relaxed text-gray-700 mb-6">Let's Makeup is a sanctuary of beauty located in the heart of Bahria Town, Lahore. We specialize in bridal, party, and editorial makeup as well as advanced skincare. Our team of experienced makeup artists uses only premium, skin-loving products to ensure you glow with confidence.</p>
+        <p class="text-lg leading-relaxed text-gray-700 mb-6">We pride ourselves on a relaxing, hygienic environment where every client is treated like royalty. High customer satisfaction and personalized attention are the cornerstones of our philosophy.</p>
+        <div class="grid grid-cols-2 gap-4 mt-8">
+          <div class="bg-white p-4 rounded-2xl shadow-sm"><i class="fas fa-star gold text-2xl"></i><span class="block font-semibold">10+ Artists</span></div>
+          <div class="bg-white p-4 rounded-2xl shadow-sm"><i class="fas fa-leaf gold text-2xl"></i><span class="block font-semibold">Premium Brands</span></div>
+          <div class="bg-white p-4 rounded-2xl shadow-sm"><i class="fas fa-spa gold text-2xl"></i><span class="block font-semibold">Luxury Ambience</span></div>
+          <div class="bg-white p-4 rounded-2xl shadow-sm"><i class="fas fa-heart gold text-2xl"></i><span class="block font-semibold">500+ Brides</span></div>
+        </div>
+      </div>
+      <div class="rounded-3xl overflow-hidden shadow-2xl"><img src="https://images.pexels.com/photos/5069603/pexels-photo-5069603.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Salon interior luxury" class="w-full h-full object-cover"></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES SECTION -->
+<section id="services" class="py-20 px-4 bg-white">
+  <div class="max-w-7xl mx-auto">
+    <h2 class="serif text-4xl md:text-5xl font-bold text-center gold mb-4">Our Signature Services</h2>
+    <p class="text-center text-gray-600 max-w-2xl mx-auto mb-12">Luxury treatments tailored for modern women</p>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+      <!-- card 1 -->
+      <div class="bg-soft-rose p-5 rounded-3xl text-center card-hover">
+        <div class="text-4xl mb-3 gold"><i class="fas fa-crown"></i></div>
+        <h3 class="font-bold text-lg">Bridal Makeup</h3>
+        <p class="text-sm text-gray-500 my-2">Flawless, long-lasting bridal package</p>
+        <p class="price-tag text-lg">PKR 12,500</p>
+      </div>
+      <!-- card 2 -->
+      <div class="bg-soft-rose p-5 rounded-3xl text-center card-hover">
+        <div class="text-4xl mb-3 gold"><i class="fas fa-calendar-alt"></i></div>
+        <h3 class="font-bold text-lg">Party Makeup</h3>
+        <p class="text-sm text-gray-500 my-2">Glam look for events & formals</p>
+        <p class="price-tag text-lg">PKR 7,500</p>
+      </div>
+      <!-- card 3 -->
+      <div class="bg-soft-rose p-5 rounded-3xl text-center card-hover">
+        <div class="text-4xl mb-3 gold"><i class="fas fa-hand-sparkles"></i></div>
+        <h3 class="font-bold text-lg">Facial & Skin Care</h3>
+        <p class="text-sm text-gray-500 my-2">Hydrating, anti-aging, glow</p>
+        <p class="price-tag text-lg">PKR 5,500</p>
+      </div>
+      <!-- card 4 -->
+      <div class="bg-soft-rose p-5 rounded-3xl text-center card-hover">
+        <div class="text-4xl mb-3 gold"><i class="fas fa-cut"></i></div>
+        <h3 class="font-bold text-lg">Hair Styling</h3>
+        <p class="text-sm text-gray-500 my-2">Blow-dry, curls, updo</p>
+        <p class="price-tag text-lg">PKR 3,500</p>
+      </div>
+      <!-- card 5 -->
+      <div class="bg-soft-rose p-5 rounded-3xl text-center card-hover">
+        <div class="text-4xl mb-3 gold"><i class="fas fa-paint-brush"></i></div>
+        <h3 class="font-bold text-lg">Hair Coloring</h3>
+        <p class="text-sm text-gray-500 my-2">Global, highlights, balayage</p>
+        <p class="price-tag text-lg">PKR 6,500+</p>
+      </div>
+      <!-- card 6 -->
+      <div class="bg-soft-rose p-5 rounded-3xl text-center card-hover">
+        <div class="text-4xl mb-3 gold"><i class="fas fa-hand-holding-heart"></i></div>
+        <h3 class="font-bold text-lg">Manicure & Pedicure</h3>
+        <p class="text-sm text-gray-500 my-2">Spa polish & nail care</p>
+        <p class="price-tag text-lg">PKR 4,200</p>
+      </div>
+      <!-- card 7 -->
+      <div class="bg-soft-rose p-5 rounded-3xl text-center card-hover">
+        <div class="text-4xl mb-3 gold"><i class="fas fa-feather"></i></div>
+        <h3 class="font-bold text-lg">Waxing</h3>
+        <p class="text-sm text-gray-500 my-2">Full body / half leg etc</p>
+        <p class="price-tag text-lg">PKR 1,800+</p>
+      </div>
+      <!-- card 8 -->
+      <div class="bg-soft-rose p-5 rounded-3xl text-center card-hover">
+        <div class="text-4xl mb-3 gold"><i class="fas fa-eye"></i></div>
+        <h3 class="font-bold text-lg">Threading</h3>
+        <p class="text-sm text-gray-500 my-2">Eyebrow shaping & upper lips</p>
+        <p class="price-tag text-lg">PKR 350</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY SECTION (lightbox) -->
+<section id="gallery" class="py-20 px-4 bg-soft-rose">
+  <div class="max-w-7xl mx-auto">
+    <h2 class="serif text-4xl md:text-5xl font-bold text-center gold mb-4">Moments of Beauty</h2>
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3 md:gap-4 mt-12">
+      <!-- images with lightbox -->
+      <a href="https://images.pexels.com/photos/6629882/pexels-photo-6629882.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" class="glightbox lightbox-img rounded-2xl overflow-hidden shadow-md"><img src="https://images.pexels.com/photos/6629882/pexels-photo-6629882.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&dpr=2" alt="bridal makeup" loading="lazy" class="w-full h-48 object-cover"></a>
+      <a href="https://images.pexels.com/photos/5069603/pexels-photo-5069603.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" class="glightbox lightbox-img rounded-2xl overflow-hidden shadow-md"><img src="https://images.pexels.com/photos/5069603/pexels-photo-5069603.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&dpr=2" alt="salon interior" loading="lazy" class="w-full h-48 object-cover"></a>
+      <a href="https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" class="glightbox lightbox-img rounded-2xl overflow-hidden shadow-md"><img src="https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&dpr=2" alt="party makeup look" loading="lazy" class="w-full h-48 object-cover"></a>
+      <a href="https://images.pexels.com/photos/3393797/pexels-photo-3393797.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" class="glightbox lightbox-img rounded-2xl overflow-hidden shadow-md"><img src="https://images.pexels.com/photos/3393797/pexels-photo-3393797.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&dpr=2" alt="facial treatment" loading="lazy" class="w-full h-48 object-cover"></a>
+      <a href="https://images.pexels.com/photos/3738081/pexels-photo-3738081.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" class="glightbox lightbox-img rounded-2xl overflow-hidden shadow-md"><img src="https://images.pexels.com/photos/3738081/pexels-photo-3738081.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&dpr=2" alt="manicure" loading="lazy" class="w-full h-48 object-cover"></a>
+    </div>
+  </div>
+</section>
+
+<!-- BOOK APPOINTMENT SECTION -->
+<section id="book" class="py-20 px-4 bg-white">
+  <div class="max-w-4xl mx-auto">
+    <h2 class="serif text-4xl md:text-5xl font-bold text-center gold mb-4">Book Your Appointment</h2>
+    <p class="text-center text-gray-600 mb-12">We’ll confirm via WhatsApp or call within hours</p>
+    <form id="bookingForm" class="grid md:grid-cols-2 gap-6 bg-soft-rose p-8 rounded-3xl shadow-xl">
+      <input type="text" placeholder="Full Name" required class="p-4 rounded-xl border border-gray-200 focus:border-gold outline-none">
+      <input type="tel" placeholder="Phone Number" required class="p-4 rounded-xl border border-gray-200 focus:border-gold outline-none">
+      <select required class="p-4 rounded-xl border border-gray-200 focus:border-gold outline-none">
+        <option>Select Service</option>
+        <option>Bridal Makeup</option>
+        <option>Party Makeup</option>
+        <option>Facial & Skin Care</option>
+        <option>Hair Styling</option>
+        <option>Hair Coloring</option>
+        <option>Manicure & Pedicure</option>
+        <option>Waxing</option>
+        <option>Threading</option>
+      </select>
+      <input type="date" required class="p-4 rounded-xl border border-gray-200 focus:border-gold outline-none">
+      <input type="time" required class="p-4 rounded-xl border border-gray-200 focus:border-gold outline-none">
+      <textarea placeholder="Message (optional)" rows="2" class="p-4 rounded-xl border border-gray-200 focus:border-gold outline-none md:col-span-2"></textarea>
+      <div class="md:col-span-2 flex flex-col sm:flex-row gap-4 justify-between items-center">
+        <button type="submit" class="btn-gold px-8 py-4 rounded-full text-lg font-semibold shadow-md w-full sm:w-auto">📩 Book via Form</button>
+        <a href="https://wa.me/923208145464?text=Hi%20Let's%20Makeup%2C%20I%20want%20to%20book%20an%20appointment." target="_blank" class="bg-[#25D366] text-white px-8 py-4 rounded-full text-lg font-semibold shadow-md flex items-center justify-center gap-2 w-full sm:w-auto"><i class="fab fa-whatsapp"></i> WhatsApp Booking</a>
+      </div>
+      <p id="confirmMsg" class="md:col-span-2 text-gold font-semibold hidden">✓ Request sent! We’ll contact you shortly.</p>
+    </form>
+  </div>
+</section>
+
+<!-- CUSTOMER REVIEWS (testimonials) -->
+<section class="py-20 px-4 bg-soft-rose">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="serif text-4xl md:text-5xl font-bold text-center gold mb-12">What Our Clients Say</h2>
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="bg-white p-6 rounded-3xl shadow-md">
+        <div class="stars mb-3"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <p class="italic">“Amazing bridal makeup! I loved my look on my wedding day.”</p>
+        <p class="mt-4 font-semibold">— Ayesha Khan</p>
+      </div>
+      <div class="bg-white p-6 rounded-3xl shadow-md">
+        <div class="stars mb-3"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <p class="italic">“Very professional makeup artists and friendly staff.”</p>
+        <p class="mt-4 font-semibold">— Hina Malik</p>
+      </div>
+      <div class="bg-white p-6 rounded-3xl shadow-md">
+        <div class="stars mb-3"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <p class="italic">“The facial service was very relaxing and results were great.”</p>
+        <p class="mt-4 font-semibold">— Sana Ali</p>
+      </div>
+      <div class="bg-white p-6 rounded-3xl shadow-md">
+        <div class="stars mb-3"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <p class="italic">“Best beauty salon in Bahria Town Lahore.”</p>
+        <p class="mt-4 font-semibold">— Maria Ahmed</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GOOGLE MAP & CONTACT -->
+<section id="contact" class="py-16 px-4 bg-white">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="serif text-4xl md:text-5xl font-bold text-center gold mb-8">Visit Our Studio</h2>
+    <div class="grid lg:grid-cols-2 gap-10 items-start">
+      <div class="w-full h-80 rounded-3xl overflow-hidden shadow-xl">
+        <!-- Google Maps embed from provided link -->
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3403.123456789!2d74.345!3d31.365!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzHCsDIxJzU0LjAiTiA3NMKwMjAnNDIuMCJF!5e0!3m2!1sen!2s!4v1234567890" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+      <div class="bg-soft-rose p-8 rounded-3xl shadow-md">
+        <p class="text-2xl mb-4"><i class="fas fa-map-pin gold mr-3"></i>56 Commercial Block, Umer Block Safari Block, Sector B Bahria Town, Lahore, 54000</p>
+        <p class="text-2xl mb-6"><i class="fas fa-phone-alt gold mr-3"></i>+92 320 8145464</p>
+        <div class="flex flex-wrap gap-4">
+          <a href="tel:+923208145464" class="btn-gold px-6 py-3 rounded-full"><i class="fas fa-phone mr-2"></i>Call Now</a>
+          <a href="https://wa.me/923208145464" target="_blank" class="bg-[#25D366] text-white px-6 py-3 rounded-full flex items-center"><i class="fab fa-whatsapp mr-2"></i>WhatsApp</a>
+          <a href="https://maps.app.goo.gl/8V3VCjC6AwdcBpPs7" target="_blank" class="bg-gray-700 text-white px-6 py-3 rounded-full flex items-center"><i class="fas fa-directions mr-2"></i>Directions</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-stone-800 text-white py-12 px-4">
+  <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-8">
+    <div>
+      <h3 class="serif text-3xl gold mb-4">Let's Makeup</h3>
+      <p class="text-sm opacity-80">Premium beauty salon in Bahria Town, Lahore. Bridal, party & skincare.</p>
+    </div>
+    <div>
+      <h4 class="font-bold text-lg mb-4 gold">Quick Links</h4>
+      <ul class="space-y-2">
+        <li><a href="#services" class="hover:text-gold">Services</a></li>
+        <li><a href="#gallery" class="hover:text-gold">Gallery</a></li>
+        <li><a href="#book" class="hover:text-gold">Book</a></li>
+        <li><a href="#contact" class="hover:text-gold">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-bold text-lg mb-4 gold">Services</h4>
+      <ul class="space-y-2 text-sm">
+        <li>Bridal Makeup</li><li>Party Makeup</li><li>Facial & Skin Care</li><li>Hair Styling/Coloring</li><li>Manicure/Pedicure</li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-bold text-lg mb-4 gold">Connect</h4>
+      <p>56 Commercial, Bahria Town Lahore</p>
+      <p class="my-2">+92 320 8145464</p>
+      <div class="flex gap-5 mt-4 text-2xl">
+        <a href="#" class="hover:text-gold"><i class="fab fa-facebook"></i></a>
+        <a href="#" class="hover:text-gold"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="hover:text-gold"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="border-t border-white/20 mt-10 pt-6 text-center text-sm opacity-70">© 2025 Let's Makeup – Lahore Beauty Salon. All rights reserved.</div>
+</footer>
+
+<!-- Structured data (local business) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BeautySalon",
+  "name": "Let's Makeup",
+  "image": "https://images.pexels.com/photos/6629882/pexels-photo-6629882.jpeg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "56 Commercial Block, Umer Block Safari Block, Sector B Bahria Town",
+    "addressLocality": "Lahore",
+    "addressRegion": "Punjab",
+    "postalCode": "54000",
+    "addressCountry": "PK"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 31.365,
+    "longitude": 74.345
+  },
+  "url": "https://letsmakeup.pk",
+  "telephone": "+923208145464",
+  "priceRange": "$$"
+}
+</script>
+
+<!-- Smooth scroll & lightbox & form handling -->
+<script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
+<script>
+  // lightbox init
+  const lightbox = GLightbox({ selector: '.glightbox', touchNavigation: true, loop: true });
+
+  // smooth scrolling
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      e.preventDefault();
+      const target = document.querySelector(this.getAttribute('href'));
+      if(target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+
+  // booking form confirmation (mock)
+  const form = document.getElementById('bookingForm');
+  const msg = document.getElementById('confirmMsg');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    msg.classList.remove('hidden');
+    setTimeout(() => msg.classList.add('hidden'), 4000);
+    form.reset();
+  });
+</script>
+</body>
+</html>
